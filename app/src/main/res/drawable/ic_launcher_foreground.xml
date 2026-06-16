@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back shield badge -->
+    <path
+        android:fillColor="#FFAE00"
+        android:pathData="M54,24 L84,54 L54,84 L24,54 Z" />
+    <!-- Crust wrapper -->
+    <path
+        android:fillColor="#FF4D4D"
+        android:pathData="M34,44 C34,44 54,30 74,44 L72,48 C54,34 36,48 36,48 Z" />
+    <!-- Cheese layer -->
+    <path
+        android:fillColor="#FFAE00"
+        android:pathData="M37,47 L54,78 L71,47 Z" />
+    <!-- Pepperoni details inside safe margins -->
+    <path
+        android:fillColor="#FF4D4D"
+        android:pathData="M48,51 C48,49.3 46.7,48 45,48 C43.3,48 42,49.3 42,51 C42,52.7 43.3,54 45,54 C46.7,54 48,52.7 48,51 Z" />
+    <path
+        android:fillColor="#FF4D4D"
+        android:pathData="M66,51 C66,49.3 64.7,48 63,48 C61.3,48 60,49.3 60,51 C60,52.7 61.3,54 63,54 C64.7,54 66,52.7 66,51 Z" />
+    <path
+        android:fillColor="#FF4D4D"
+        android:pathData="M57,63 C57,61.3 55.7,60 54,60 C52.3,60 51,61.3 51,63 C51,64.7 52.3,66 54,66 C55.7,66 57,64.7 57,63 Z" />
+</vector>

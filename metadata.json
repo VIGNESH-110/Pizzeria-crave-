@@ -1,0 +1,6 @@
+{
+  "name": "Pizzeria Crave",
+  "description": "Custom customer ordering and order tracking app for Pizzeria Crave with incoming notifications for the cafe owner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
